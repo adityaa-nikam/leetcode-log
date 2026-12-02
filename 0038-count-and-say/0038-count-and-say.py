@@ -1,15 +1,17 @@
 class Solution:
     def countAndSay(self, n: int) -> str:
-        s = "1"
-        for _ in range(1, n):
-            nxt = []
+        res = "1"
+        
+        for _ in range(n - 1):
+            curr = []
             i = 0
-            while i < len(s):
+            while i < len(res):
                 count = 1
-                while i + 1 < len(s) and s[i] == s[i + 1]:
-                    count += 1
+                while i + 1 < len(res) and res[i] == res[i + 1]:
                     i += 1
-                nxt.append(str(count) + s[i])
+                    count += 1
+                curr.append(str(count) + res[i])
                 i += 1
-            s = "".join(nxt)
-        return s
+            res = "".join(curr)
+            
+        return res
