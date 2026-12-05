@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0748-shortest-completing-word](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0748-shortest-completing-word) |
 | [0888-fair-candy-swap](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0888-fair-candy-swap) |
 | [0908-smallest-range-i](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0908-smallest-range-i) |
 | [0912-sort-an-array](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0912-sort-an-array) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0645-set-mismatch) |
 | [0705-design-hashset](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0706-design-hashmap) |
+| [0748-shortest-completing-word](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0748-shortest-completing-word) |
 | [0888-fair-candy-swap](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0888-fair-candy-swap) |
 | [1512-number-of-good-pairs](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/1512-number-of-good-pairs) |
 | [1763-longest-nice-substring](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/1763-longest-nice-substring) |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0696-count-binary-substrings](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0696-count-binary-substrings) |
 | [0709-to-lower-case](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0709-to-lower-case) |
+| [0748-shortest-completing-word](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0748-shortest-completing-word) |
 | [1763-longest-nice-substring](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/1763-longest-nice-substring) |
 | [3174-clear-digits](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3174-clear-digits) |
 ## Divide and Conquer
