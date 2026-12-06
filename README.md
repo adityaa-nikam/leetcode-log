@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0724-find-pivot-index) |
+| [0746-min-cost-climbing-stairs](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0746-min-cost-climbing-stairs) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0748-shortest-completing-word](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0748-shortest-completing-word) |
 | [0888-fair-candy-swap](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0888-fair-candy-swap) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0233-number-of-digit-one](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0233-number-of-digit-one) |
 | [0338-counting-bits](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0746-min-cost-climbing-stairs) |
 | [1025-divisor-game](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/1025-divisor-game) |
 ## Database
 |  |
