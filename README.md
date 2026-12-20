@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0088-merge-sorted-array) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0125-valid-palindrome) |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0233-number-of-digit-one](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0233-number-of-digit-one) |
@@ -399,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0682-baseball-game) |
@@ -554,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0496-next-greater-element-i) |
 ## Enumeration
 |  |
