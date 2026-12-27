@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1922-count-good-numbers](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/1922-count-good-numbers) |
 | [3360-stone-removal-game](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3360-stone-removal-game) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3894-traffic-signal-color](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0748-shortest-completing-word](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/0748-shortest-completing-word) |
 | [1763-longest-nice-substring](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/1763-longest-nice-substring) |
 | [3174-clear-digits](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3174-clear-digits) |
+| [3894-traffic-signal-color](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3174-clear-digits](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
