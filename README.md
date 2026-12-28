@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2389-longest-subsequence-with-limited-sum](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3689-maximum-total-subarray-value-i](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3689-maximum-total-subarray-value-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/1732-find-the-highest-altitude) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/2389-longest-subsequence-with-limited-sum) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/adityaa-nikam/leetcode-practice-JAVA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting
 |  |
 | ------- |
